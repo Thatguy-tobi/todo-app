@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="daily_background">#FF0E0F11</color>
+    <color name="widget_surface">#FF1C1D21</color>
+    <color name="widget_text">#FFF2F2F4</color>
+    <color name="widget_text_secondary">#FF9A9CA3</color>
+    <color name="widget_track">#FF2E3035</color>
+    <color name="widget_fab">#FFF2F2F4</color>
+    <color name="widget_fab_icon">#FF0E0F11</color>
+</resources>

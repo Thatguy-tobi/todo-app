@@ -1,0 +1,28 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Built apps and signing keys
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# Secrets, logs and local tools
+.env
+.env.*
+*.log
+.claude/
+.vscode/
+Thumbs.db
